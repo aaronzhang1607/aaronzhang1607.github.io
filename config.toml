@@ -10,6 +10,8 @@ disableKinds = ["taxonomy", "term"]
     lang = "en"
     author = "Yajie Zhang"
     description = "Research Assistant @ WangLab (CIBR) · Hibernation"
+    jobTitle = "Research Assistant"
+    affiliation = "Chinese Institute for Brain Research (CIBR)"
     favicon = "favicon.ico"
     [params.style]  # appearance options
         fontFamily = "Inconsolata, ui-monospace, Consolas, monospace"
