@@ -56,17 +56,17 @@ Welcome to my website. Research notes and posts are collected under [Posts](/pos
 <div class="g-body">
 <p><strong>A Multimodal Assay to Infer Body Temperature Set-Point Shifts in Freely Moving Mice</strong></p>
 <p>Yu Huang, Shikang Guan, <strong>Yajie Zhang</strong>, Fa Peng, Tong Guo, Jingyi Yao, Wenlong Li, Li Zhang, Lei Zhang, Tongfei Wang</p>
-<p><em>Journal of Visualized Experiments</em>, (235), 2026 (Published) · <a href="https://doi.org/10.3791/71693">doi:10.3791/71693</a></p>
+<p><em>Journal of Visualized Experiments (JoVE)</em>, (235), e71693, 2026 (Published) · <a href="https://doi.org/10.3791/71693">doi:10.3791/71693</a></p>
 </div>
 </div>
 
 <div class="grid-list">
 <div class="g-num">[2]</div>
 <div class="g-body">
-<p><strong>HIBER-MAP: a multimodal platform for high-throughput hibernation monitoring and arousal prediction in ground squirrels</strong></p>
+<p><strong>HIBER-MAP: A Multimodal Toolbox for High-Throughput Hibernation Monitoring and Arousal Prediction in Ground Squirrels</strong></p>
 <p>Hao Huang*, Qihui Jia*, Wendi Shi*, <strong>Yajie Zhang</strong>, Haojun Sang, Xin Xing, Yu Zhou, Xueting Sun, Lei Zhang, Tongfei A. Wang</p>
 <p><small>* These authors contributed equally to this work.</small></p>
-<p><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7279059">SSRN Preprint</a> (Cell Press Sneak Peek), 2026 (Under Review)</p>
+<p><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7279059">Available at SSRN 7279059</a> (Cell Press Sneak Peek), 2026 (Under Review)</p>
 </div>
 </div>
 
